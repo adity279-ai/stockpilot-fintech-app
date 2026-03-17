@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "StockPilot Next SDK54",
+    "slug": "stockpilot-next-real-version-sdk54",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#020617"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.aditya.stockpilotnext",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#020617"
+      },
+      "versionCode": 1
+    },
+    "extra": {
+      "appDisplayName": "StockPilot Next",
+      "marketProvider": "demo",
+      "apiBaseUrl": "https://YOUR_BACKEND_URL",
+      "supabaseUrl": "https://YOUR_PROJECT.supabase.co",
+      "supabaseAnonKey": "YOUR_SUPABASE_ANON_KEY",
+      "upstoxAccessToken": "YOUR_UPSTOX_ACCESS_TOKEN",
+      "kiteApiKey": "YOUR_KITE_API_KEY",
+      "kiteAccessToken": "YOUR_KITE_ACCESS_TOKEN",
+      "eas": {
+        "projectId": "YOUR_EAS_PROJECT_ID"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "newArchEnabled": true
+  }
+}
